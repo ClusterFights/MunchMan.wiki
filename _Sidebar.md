@@ -1,4 +1,4 @@
-**[Home](home)**
+**[Home](Home)**
 
 **Blog**
 * [02/22/2019](test1)
